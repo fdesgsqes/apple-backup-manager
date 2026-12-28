@@ -92,3 +92,7 @@ L’archive contient un projet Xcode, les sources Swift, les ressources et les s
 - `/usr/bin/python3 Scripts/project.py` régénère le projet Xcode si les sources changent. La régénération de l’icône utilise AppKit et un script local d’assemblage ICNS. Python n’intervient pas dans le fonctionnement normal du gestionnaire.
 
 Le bundle ne contient pas les dépendances lourdes. Sur un Mac sans composants, la commande « Installer le moteur USB » de Réglages utilise les téléchargements officiels, vérifie les empreintes des catalogues et teste les versions. Les outils de compilation Apple sont nécessaires pour relier les bibliothèques USB lors de cette installation. Aucun Homebrew global n’est installé. Les versions et empreintes des paquets effectivement installés sont dans Notices. Les catalogues évoluent, donc la reconstruction des dépendances à l’identique n’est pas garantie.
+
+## Licence
+
+[MIT](LICENSE) © 2026 fdesgsqes. Vous pouvez utiliser, modifier et redistribuer le code, y compris à des fins commerciales, en conservant la mention de copyright et le texte de la licence. Les composants tiers restent soumis à leurs licences respectives.
