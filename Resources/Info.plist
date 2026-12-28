@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDevelopmentRegion</key><string>fr</string>
+<key>CFBundleLocalizations</key><array><string>fr</string></array>
+<key>CFBundleExecutable</key><string>BackupManager</string>
+<key>CFBundleIdentifier</key><string>fr.local.AppleBackupManager</string>
+<key>CFBundleName</key><string>Apple Backup Manager</string>
+<key>CFBundleDisplayName</key><string>Apple Backup Manager</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.6</string>
+<key>CFBundleVersion</key><string>7</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSMultipleInstancesProhibited</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>NSRemovableVolumesUsageDescription</key><string>Enregistrer les sauvegardes sur le disque que vous choisissez.</string>
+<key>NSPhotoLibraryUsageDescription</key><string>Copier vos photos et vidéos originales dans le dossier de sauvegarde choisi, y compris les originaux disponibles dans iCloud. Aucun élément de Photos ne sera modifié ou supprimé.</string>
+</dict></plist>
